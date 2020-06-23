@@ -27,25 +27,6 @@ The keywords will be matched to the website body (case sensitive). Any keyword n
 
 The code responsible for checking is in [Monitor/Jobs.py](https://github.com/h4sh5/scorebot/blob/version3.0/Monitors/Jobs.py), in the `verify_page` function (mostly).
 
-Obviously, there can be more than one url checked per service. Simple add it to the JSON array, for example:
-
-```json
-{
-	"urls":
-	[
-		{
-			"keywords": ["Hello","Wordpress"],
-			"size": 990,
-			"url": "/index.html"
-		},
-		{
-			"keywords": ["flag{secret_flag_1234}"],
-			"size": 37,
-			"url": "/flag.txt"
-		}
-	]
-}
-```
 
 ## attach content to service
 
