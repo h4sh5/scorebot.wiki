@@ -1,5 +1,7 @@
 To setup service content checking, login to the django admin page on port 4000. (for example, open http://127.0.0.1:4000/admin)
 
+## add service content
+
 Click on "Service Content" under "Scorebot Grid Models", and there you can add a new service content.
 
 The "Content Label" (or previously Content Type) is unused during the checking process. You can use this to label your content for ease of identification.
@@ -44,3 +46,8 @@ Obviously, there can be more than one url checked per service. Simple add it to 
 	]
 }
 ```
+
+## attach content to service
+
+To use a newly added content, you need to apply it on a service. When creating/editing a service, simply select your desired service content from the drop down menu of "Content", then SAVE your changes.
+
